@@ -64,6 +64,43 @@ Ferramenta de trabalho bonita e silenciosa. Muita informação, pouco ruído. A 
 - Rodapé com **"Calcular ⌄"** por coluna (soma, média, contagem).
 - Hover na linha: fundo cinza bem claro.
 
+### Cadastro e edição
+
+Preencher acontece **no painel da direita**, sem sair da lista:
+
+```
+┌──────────┬───────────────────────────┬────────────────────────────┐
+│ ▣ Empresa│ ▥ Clientes  [+ Novo reg.] │ ◼ Padaria Central        ✕ │
+│          ├───────────────────────────┼────────────────────────────┤
+│ ▥ Client.│ ☐ ◼ Padaria Central   ◀── │ GERAL                      │
+│ ◎ Pedidos│ ☐ ◼ Mercado Sol           │ ▤ CNPJ         12.ABC.345… │
+│          │ ☐ ◼ Auto Peças Lima       │ ☏ Telefone     (41) 9999…  │
+│          │                           │ 👤 Responsável ◯ Ana       │
+│          │                           │ ENDEREÇO                   │
+│          │                           │ ⌖ Cidade       Curitiba    │
+└──────────┴───────────────────────────┴────────────────────────────┘
+```
+
+- **"+ Novo registro"** abre o painel vazio, com o foco no primeiro campo.
+- Cada campo é uma linha: ícone e rótulo à esquerda, valor à direita. Campos agrupados por assunto, com título pequeno.
+- O rótulo fica sempre visível e em `--text-secondary`. `--text-tertiary` não serve para texto que precisa ser lido.
+- **Editar:** clicar no valor transforma em campo. `Enter` ou sair do campo salva, `Esc` cancela, e um aviso curto confirma.
+- **Criar:** só grava ao clicar em "Salvar", no rodapé do painel. Enquanto o painel estiver aberto para criar, "Salvar" é o único botão azul.
+- Peça só o obrigatório para criar; o resto a pessoa completa depois.
+- O erro aparece logo abaixo do campo e diz como corrigir. Nada do que foi digitado se perde.
+- Fechar com algo não salvo pede confirmação.
+- Tipo certo de campo: data com seletor, opção com lista, pessoa e empresa com busca, sim ou não com chave.
+- Cadastro longo, com mais de 15 campos: página própria, com as mesmas linhas e grupos.
+- No celular, o painel ocupa a tela toda, e campos e botões têm 44px.
+
+### Versão pequena
+
+Em ferramenta local ou projeto pequeno, mantenha tabela, painel, tokens e botão único. Pode tirar:
+
+- a sidebar, se houver só um tipo de registro;
+- Favoritos, seletor de workspace, visões salvas e a coluna "+";
+- checkbox por linha, se não houver ação em lote.
+
 ---
 
 ## Tokens
@@ -122,7 +159,7 @@ Ferramenta de trabalho bonita e silenciosa. Muita informação, pouco ruído. A 
 | **Avatar** | Redondo, 16px na tabela e 24px em detalhes; iniciais quando não há foto. |
 | **Input** | 32px de altura, borda `--border`, foco com borda `--accent`. |
 | **Menu flutuante** | Fundo branco, `--shadow-float`, `--radius-md`, itens de 32px. |
-| **Painel de detalhe** | Abre à direita, por cima da tabela, com 480px de largura. |
+| **Painel de detalhe** | Abre à direita, por cima da tabela, com 480px de largura. Ver "Cadastro e edição". |
 
 ## Estados
 
@@ -137,3 +174,4 @@ Ferramenta de trabalho bonita e silenciosa. Muita informação, pouco ruído. A 
 - Linhas altas e espaçadas como em site de marketing.
 - Cores fortes no fundo das colunas.
 - Tabela sem filtro e sem ordenação.
+- Formulário em card no meio da tela ou em modal.

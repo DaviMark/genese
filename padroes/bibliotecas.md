@@ -18,7 +18,8 @@ Biblioteca cuida do que é comum: tabela, gráfico, data, planilha, senha. O có
 
 | Preciso de… | Use |
 |---|---|
-| Visual pronto em projeto pequeno | Pico CSS (`@picocss/pico`) |
+| Telas de cadastro, em qualquer porte | Tabulator para a tabela e Bootstrap para os campos, com os tokens do [`twenty-style`](../design-systems/twenty-style/DESIGN.md) |
+| Ferramenta de uma tela, sem cadastro | Pico CSS (`@picocss/pico`) |
 | Visual e componentes sem React | Bootstrap (`bootstrap`), com as cores e fontes do design system |
 | Componentes com React | shadcn/ui (`shadcn`) com Tailwind CSS |
 | Ícones | Lucide (`lucide`, `lucide-react`) |
@@ -39,8 +40,8 @@ Biblioteca cuida do que é comum: tabela, gráfico, data, planilha, senha. O có
 
 | Preciso de… | Use |
 |---|---|
-| Painel de dados local, sem fazer front | Streamlit (`streamlit`) |
-| Tela local com botões e formulários, só em Python | NiceGUI (`nicegui`) |
+| Painel local só para ver dados | Streamlit (`streamlit`) |
+| Tela local com botões, só em Python, sem cadastro | NiceGUI (`nicegui`) |
 | Janela de programa / gerar `.exe` | pywebview / PyInstaller |
 | API | FastAPI com Pydantic |
 | HTML gerado no servidor | Jinja2 (`jinja2`) |

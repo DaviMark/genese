@@ -18,7 +18,7 @@ Vale o porte em que cair a maioria das respostas. **Na dúvida entre dois, fique
 | | Pequeno | Médio | Grande |
 |---|---|---|---|
 | **Plano** | Resumo de até 10 linhas na conversa | Spec e plano curtos em `docs/` | Spec, plano e registro de decisões |
-| **Tela** | HTML com biblioteca de CSS pronta, ou Streamlit | HTML, CSS e JavaScript com bibliotecas prontas | React com componentes prontos |
+| **Tela** | HTML com biblioteca pronta; Streamlit só para ver dados | HTML, CSS e JavaScript com bibliotecas prontas | React com componentes prontos |
 | **Back-end** | Nenhum, ou Python em um só processo | FastAPI | FastAPI, com fila ou cache se a medição pedir |
 | **Dados** | Arquivo ou SQLite | SQL Server | SQL Server, com alta disponibilidade |
 | **Login** | Não, se roda só na sua máquina | Sim, com perfis | Sim, com perfis, 2FA e auditoria |
@@ -33,14 +33,15 @@ React no médio só se houver muitas telas com estado compartilhado.
 | Quero… | Comece por |
 |---|---|
 | Uma calculadora ou ferramenta de uma tela | Um arquivo `index.html`, que abre com dois cliques |
-| Ver gráficos e explorar uma planilha | Streamlit |
-| Cadastro simples no navegador | FastAPI, HTMX e SQLite em `127.0.0.1` |
+| Só ver gráficos e explorar uma planilha, sem cadastrar | Streamlit |
+| Cadastrar e preencher coisas | FastAPI, HTMX e SQLite em `127.0.0.1`, com o layout [`twenty-style`](../design-systems/twenty-style/DESIGN.md) |
 | Um programa com janela, em `.exe` | pywebview com PyInstaller |
 | Automatizar uma tarefa | Um script Python |
 | Só controlar uma lista | Uma planilha. Diga isso e não construa nada |
 
 No pequeno:
 
+- Tem cadastro ou preenchimento? O visual é o `twenty-style`, na "Versão pequena".
 - Poucos arquivos. Sem pasta com um arquivo só, sem camada que apenas repassa.
 - Rodar com **um comando**, escrito no `README.md`.
 - Servidor local escuta só em `127.0.0.1`, nunca em `0.0.0.0`.

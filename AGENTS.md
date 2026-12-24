@@ -56,10 +56,12 @@ Para bug, comece pela skill `systematic-debugging`, não pelo código.
 
 ### Qual design system usar
 
+Formulário de contato dentro de um site segue o visual do site.
+
 | Tipo | Design system |
 |---|---|
 | Site | Um do [Awesome Design MD](https://github.com/VoltAgent/awesome-design-md), escolhido com a pessoa |
-| Sistema ou desktop | [`design-systems/twenty-style`](design-systems/twenty-style/DESIGN.md) |
+| Sistema ou desktop, **de qualquer porte**, e toda tela de cadastro ou preenchimento | [`design-systems/twenty-style`](design-systems/twenty-style/DESIGN.md) |
 | Tela de login | Sempre [`skills/tela-de-login`](skills/tela-de-login/SKILL.md) |
 
 ---

@@ -6,7 +6,7 @@ Todo projeto com tela parte de **uma referência visual escolhida**, nunca do ze
 
 | Tipo de projeto | Design system |
 |---|---|
-| **Sistema** ou **desktop** | [`twenty-style`](twenty-style/DESIGN.md), sempre |
+| **Sistema** ou **desktop**, inclusive pequeno e local | [`twenty-style`](twenty-style/DESIGN.md), sempre |
 | **Site** | Um do Awesome Design MD, escolhido com a pessoa |
 
 ## Sites: Awesome Design MD
