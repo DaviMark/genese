@@ -2,6 +2,8 @@
 
 Peça ao agente: *"Audite o sistema contra `checklists/saas-pre-lancamento.md`, item por item."*
 
+> No projeto pequeno ou local, pule o que não existe nele: preços, checkout, SEO, analytics e os padrões que não foram usados.
+
 ## Estrutura e experiência
 - [ ] Página 404 personalizada
 - [ ] Navegação simples, seguindo o `twenty-style`

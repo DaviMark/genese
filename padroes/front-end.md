@@ -2,9 +2,10 @@
 
 ## Stack padrão
 
-- **HTML, CSS e JavaScript vanilla.** Sem framework por padrão.
-- Framework (React, Vue, Svelte) só quando o plano justificar: muitas telas com estado compartilhado, time que já usa, ou biblioteca indispensável.
-- Animação complexa em site: **Framer Motion** (com React) ou **CSS + Web Animations API** (vanilla).
+- **HTML, CSS e JavaScript**, com bibliotecas prontas para o que é comum: ver [`bibliotecas.md`](bibliotecas.md).
+- **React** no porte grande, ou quando há muitas telas com estado compartilhado, time que já usa ou biblioteca indispensável.
+- Animação complexa em site: **Motion** (antigo Framer Motion) ou **CSS + Web Animations API**.
+- No porte pequeno, um `index.html` com CSS e JavaScript junto pode bastar. A estrutura abaixo é para médio e grande.
 
 ## Estrutura de pastas
 

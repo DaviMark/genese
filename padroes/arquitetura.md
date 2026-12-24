@@ -1,6 +1,6 @@
 # Padrão de arquitetura
 
-Como organizar o projeto. Para dimensionar e escolher as peças do sistema, ver [`system-design.md`](system-design.md).
+Como organizar o projeto. Para dimensionar e escolher as peças do sistema, ver [`system-design.md`](system-design.md). Vale para médio e grande; no pequeno, siga [`porte-do-projeto.md`](porte-do-projeto.md).
 
 ## Princípios
 

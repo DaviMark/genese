@@ -49,7 +49,7 @@ cd meu-projeto
 Quero construir um sistema pra controlar as entregas da frota.
 ```
 
-O agente **não** sai escrevendo código. Primeiro ele conversa com você pra entender o problema e decidir o tipo de projeto. Só depois de você aprovar o plano é que começa a construção.
+O agente **não** sai escrevendo código. Primeiro ele conversa com você pra entender o problema e decidir o tipo e o tamanho do projeto. Só depois de você aprovar o plano é que começa a construção.
 
 ---
 
@@ -92,6 +92,16 @@ O agente **não** sai escrevendo código. Primeiro ele conversa com você pra en
 | **Script** | Automação que roda e termina | — |
 | **Nada** | O problema se resolve sem código | — |
 
+### E o tamanho certo
+
+| Porte | Exemplo | O que o agente faz |
+|---|---|---|
+| **Pequeno** | Ferramenta local, script, teste de ideia | Resumo curto, poucos arquivos, roda na sua máquina |
+| **Médio** | Sistema de uma equipe | Plano, servidor, login e testes |
+| **Grande** | Produto com muitos clientes | Estrutura completa, com CI/CD, monitoramento e auditoria |
+
+O agente propõe o menor porte que resolve e só cresce quando houver motivo.
+
 ---
 
 ## As regras que nunca mudam
@@ -102,6 +112,8 @@ O agente **não** sai escrevendo código. Primeiro ele conversa com você pra en
 - **Login dividido meio a meio.** Prévia da plataforma à esquerda, formulário à direita. Nunca um card no meio da tela.
 - **Sistemas seguem o layout do Twenty CRM.**
 - **Segurança desde o primeiro commit.**
+- **Biblioteca pronta antes de criar do zero.**
+- **Estrutura do tamanho do projeto.**
 
 ---
 

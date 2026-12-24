@@ -1,10 +1,10 @@
 # Padrão de dependências
 
-Cada biblioteca é código de outra pessoa rodando com as permissões do seu sistema. A melhor dependência é a que não precisou entrar.
+Aproveitar biblioteca pronta é o caminho padrão; quais usar está em [`bibliotecas.md`](bibliotecas.md). Este arquivo diz como escolher uma **fora do catálogo** e como cuidar de todas, porque cada uma é código de outra pessoa rodando com as permissões do seu sistema.
 
 ## Antes de adicionar
 
-1. A linguagem ou o navegador já faz? Dá para escrever em até 50 linhas claras? Então não adicione. **Exceção:** criptografia, autenticação e datas com fuso nunca são feitas à mão.
+1. A linguagem, o navegador ou uma biblioteca já instalada resolve? Então não adicione outra. Criptografia, autenticação e datas com fuso nunca são feitas à mão.
 2. Confira:
 
 | Pergunta | Aceite |

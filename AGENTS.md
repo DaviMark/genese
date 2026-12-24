@@ -13,9 +13,10 @@ Na conversa, descubra:
 1. **Qual é o problema** e quem sofre com ele.
 2. **Quem vai usar** e em que situação (celular na rua, desktop no escritório…).
 3. **Qual é o tipo de projeto**: site, sistema, desktop, script ou nada.
-4. **O que é sucesso** para essa entrega.
+4. **Qual é o porte**: pequeno, médio ou grande, seguindo [`padroes/porte-do-projeto.md`](padroes/porte-do-projeto.md).
+5. **O que é sucesso** para essa entrega.
 
-Só passe para o plano quando a pessoa confirmar o tipo. Só passe para o código quando ela aprovar o plano.
+Só passe para o plano quando a pessoa confirmar o tipo e o porte. Só passe para o código quando ela aprovar o plano.
 
 ### Projeto criado a partir do Gênese
 
@@ -29,7 +30,7 @@ Só passe para o plano quando a pessoa confirmar o tipo. Só passe para o códig
 
 | Etapa | O que fazer | Skill |
 |---|---|---|
-| 1. Triagem | Conversar e decidir o tipo | `triagem-de-projeto` + `brainstorming` |
+| 1. Triagem | Conversar e decidir o tipo e o porte | `triagem-de-projeto` + `brainstorming` |
 | 2. Plano | Escrever spec e plano; pedir aprovação | `writing-plans` |
 | 3. Design | Escolher o design system e planejar as telas | `design-systems/` + `impeccable` |
 | 4. Construção | Implementar com teste antes do código | `test-driven-development` + `padroes/` |
@@ -38,6 +39,8 @@ Só passe para o plano quando a pessoa confirmar o tipo. Só passe para o códig
 | 7. Auditoria | Rodar regras e checklists | `web-design-guidelines` + `owasp-security` + `checklists/` |
 | 8. Review | Revisar antes de finalizar | `requesting-code-review` |
 | 9. Finalizar | Fechar a branch | `finishing-a-development-branch` |
+
+**No projeto pequeno, o fluxo encurta:** conversa, resumo de até 10 linhas aprovado, construção, teste da regra principal e conferência na tela. Dispense spec em arquivo, `writing-plans`, subagentes, motion e branch separada, mesmo que uma skill peça.
 
 Para bug, comece pela skill `systematic-debugging`, não pelo código.
 
@@ -63,41 +66,49 @@ Para bug, comece pela skill `systematic-debugging`, não pelo código.
 
 ## 4. Regras de código
 
-Os padrões ficam em [`padroes/`](padroes). **Leia só os que valem para o tipo de projeto**, antes de escrever o plano:
+Os padrões ficam em [`padroes/`](padroes). Primeiro defina o porte com [`porte-do-projeto.md`](padroes/porte-do-projeto.md). Depois **leia só o que a tabela pede**:
 
-| Padrão | Site | Sistema | Desktop | Script |
-|---|:---:|:---:|:---:|:---:|
-| [`codigo-e-git.md`](padroes/codigo-e-git.md) | ● | ● | ● | ● |
-| [`qualidade-e-testes.md`](padroes/qualidade-e-testes.md) | ● | ● | ● | ● |
-| [`documentacao.md`](padroes/documentacao.md) | ● | ● | ● | ● |
-| [`seguranca.md`](padroes/seguranca.md) | ● | ● | ● | ● |
-| [`dependencias.md`](padroes/dependencias.md) | ○ | ● | ● | ○ |
-| [`configuracao-e-segredos.md`](padroes/configuracao-e-segredos.md) | ○ | ● | ● | ○ |
-| [`erros-e-resiliencia.md`](padroes/erros-e-resiliencia.md) | ○ | ● | ● | ● |
-| [`front-end.md`](padroes/front-end.md) | ● | ● | ● | — |
-| [`acessibilidade.md`](padroes/acessibilidade.md) | ● | ● | ● | — |
-| [`performance.md`](padroes/performance.md) | ● | ● | ○ | ○ |
-| [`internacionalizacao.md`](padroes/internacionalizacao.md) | ○ | ● | ● | ○ |
-| [`estilo-de-site.md`](padroes/estilo-de-site.md) | ● | — | — | — |
-| [`seo.md`](padroes/seo.md) | ● | ○ | — | — |
-| [`arquitetura.md`](padroes/arquitetura.md) | ○ | ● | ● | — |
-| [`system-design.md`](padroes/system-design.md) | — | ● | ○ | — |
-| [`back-end.md`](padroes/back-end.md) | ○ | ● | ● | ● |
-| [`api.md`](padroes/api.md) | ○ | ● | ○ | — |
-| [`dados-e-migracoes.md`](padroes/dados-e-migracoes.md) | ○ | ● | ○ | ○ |
-| [`privacidade-lgpd.md`](padroes/privacidade-lgpd.md) | ○ | ● | ○ | ○ |
-| [`observabilidade.md`](padroes/observabilidade.md) | ○ | ● | ○ | ○ |
-| [`ci-cd.md`](padroes/ci-cd.md) | ○ | ● | ○ | ○ |
-| [`backup-e-recuperacao.md`](padroes/backup-e-recuperacao.md) | ○ | ● | ○ | — |
-| [`versionamento.md`](padroes/versionamento.md) | — | ● | ● | — |
+| Padrão | Pequeno | Médio | Grande | Quando vale |
+|---|:---:|:---:|:---:|---|
+| [`porte-do-projeto.md`](padroes/porte-do-projeto.md) | ● | ● | ● | Sempre, já na triagem |
+| [`bibliotecas.md`](padroes/bibliotecas.md) | ● | ● | ● | Sempre |
+| [`codigo-e-git.md`](padroes/codigo-e-git.md) | ● | ● | ● | Sempre |
+| [`qualidade-e-testes.md`](padroes/qualidade-e-testes.md) | ● | ● | ● | Sempre; no pequeno, só o mínimo do porte |
+| [`documentacao.md`](padroes/documentacao.md) | ○ | ● | ● | Outra pessoa vai usar ou manter |
+| [`dependencias.md`](padroes/dependencias.md) | ○ | ● | ● | Biblioteca fora do catálogo |
+| [`front-end.md`](padroes/front-end.md) | ● | ● | ● | Tem tela em HTML |
+| [`acessibilidade.md`](padroes/acessibilidade.md) | ○ | ● | ● | Tem tela que outras pessoas usam |
+| [`estilo-de-site.md`](padroes/estilo-de-site.md) | ● | ● | ● | É site |
+| [`seo.md`](padroes/seo.md) | ● | ● | ● | É site público |
+| [`performance.md`](padroes/performance.md) | ○ | ● | ● | É site público, ou há muito dado ou uso |
+| [`internacionalizacao.md`](padroes/internacionalizacao.md) | ○ | ○ | ● | Mostra data e valor, ou tem outro idioma |
+| [`arquitetura.md`](padroes/arquitetura.md) | — | ● | ● | Tem back-end |
+| [`system-design.md`](padroes/system-design.md) | — | ○ | ● | Várias peças ou integrações |
+| [`back-end.md`](padroes/back-end.md) | ○ | ● | ● | Tem API ou servidor |
+| [`api.md`](padroes/api.md) | ○ | ● | ● | Tem API |
+| [`dados-e-migracoes.md`](padroes/dados-e-migracoes.md) | ○ | ● | ● | Tem banco de dados |
+| [`erros-e-resiliencia.md`](padroes/erros-e-resiliencia.md) | ○ | ● | ● | Chama outro sistema ou recebe pagamento |
+| [`seguranca.md`](padroes/seguranca.md) | ○ | ● | ● | Fica na internet, tem login ou recebe arquivo |
+| [`privacidade-lgpd.md`](padroes/privacidade-lgpd.md) | ○ | ○ | ○ | Guarda dado de outras pessoas |
+| [`configuracao-e-segredos.md`](padroes/configuracao-e-segredos.md) | ○ | ● | ● | Usa senha ou chave |
+| [`backup-e-recuperacao.md`](padroes/backup-e-recuperacao.md) | ○ | ● | ● | Guarda dado que não dá para refazer |
+| [`observabilidade.md`](padroes/observabilidade.md) | — | ○ | ● | Roda em servidor e alguém depende dele |
+| [`ci-cd.md`](padroes/ci-cd.md) | — | ○ | ● | Tem publicação frequente ou mais de uma pessoa no código |
+| [`versionamento.md`](padroes/versionamento.md) | — | ○ | ● | Quem usa precisa saber a versão |
 
-● sempre · ○ se o projeto tiver o assunto (por exemplo, site com formulário guarda dado pessoal e pede `privacidade-lgpd.md`) · — não se aplica
+● leia, se o projeto se encaixa em "Quando vale" · ○ não é comum nesse porte; leia só se "Quando vale" for claramente o caso · — dispense
 
-Cada padrão diz o que usar, o que **não** usar e como conferir. No plano, liste quais você vai seguir e qualquer exceção, com o motivo.
+Cada padrão diz o que usar, o que **não** usar e como conferir. Quando um padrão pedir mais do que o porte precisa, **vale o porte**, menos em segurança, dado pessoal e perda de dados. No plano, liste os padrões que vai seguir e qualquer exceção, com o motivo.
 
-**O Gênese é só instrução.** Os padrões citam ferramentas como sugestão. Não instale programa, biblioteca ou serviço que não esteja no plano aprovado.
+### Aproveite o que já existe
 
-Stack padrão: **HTML, CSS e JavaScript vanilla** no front e **FastAPI + SQL Server (pyodbc)** no back. Mudar o stack exige um motivo dito em voz alta no plano.
+Antes de criar algo do zero, siga a ordem de [`bibliotecas.md`](padroes/bibliotecas.md): o que já está no projeto, o que a linguagem faz, biblioteca pronta e, só então, código próprio.
+
+O Gênese em si é só instrução e não traz biblioteca instalada. Cada projeto instala **apenas** o que está no plano aprovado.
+
+### Stack
+
+O ponto de partida depende do porte, na tabela "O que muda em cada porte" de [`porte-do-projeto.md`](padroes/porte-do-projeto.md). Para médio: **HTML, CSS e JavaScript com bibliotecas prontas** no front e **FastAPI + SQL Server (pyodbc)** no back. Sair do ponto de partida exige um motivo dito no plano.
 
 ---
 
@@ -131,6 +142,6 @@ Não diga "pronto" sem:
 
 1. Rodar os testes e mostrar que passaram.
 2. Abrir a tela no navegador e olhar o print.
-3. Rodar o checklist do tipo de projeto, em [`checklists/`](checklists).
+3. Rodar o checklist do tipo de projeto, em [`checklists/`](checklists). No pequeno, só os itens que fazem sentido.
 4. Rodar a seção "Como conferir" de cada padrão listado no plano.
 5. Listar o que ficou de fora, se algo ficou.

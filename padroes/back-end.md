@@ -3,11 +3,13 @@
 ## Stack padrão
 
 - **Python 3.11+** com **FastAPI**
-- **SQL Server** via **pyodbc**
+- **SQL Server** via **pyodbc**; no porte pequeno, **SQLite**
 - **Pydantic** para validar entrada e saída
 - **pytest** para testes
 
 ## Estrutura de pastas
+
+Para médio e grande. No pequeno, poucos arquivos bastam: ver [`porte-do-projeto.md`](porte-do-projeto.md).
 
 ```
 backend/

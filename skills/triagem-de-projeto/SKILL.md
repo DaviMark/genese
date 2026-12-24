@@ -18,6 +18,8 @@ Faça **uma pergunta por vez** e espere a resposta. Não despeje um questionári
 5. **Acesso.** "Precisa de login? Mais de um perfil de acesso?"
 6. **Sucesso.** "Como você vai saber que funcionou?"
 
+Pare de perguntar assim que der para decidir. Em ideia simples, duas ou três respostas bastam; o resto você propõe e a pessoa corrige.
+
 ## Como decidir o tipo
 
 | Se… | Tipo |
@@ -30,6 +32,10 @@ Faça **uma pergunta por vez** e espere a resposta. Não despeje um questionári
 
 Se ficar entre dois tipos, explique a diferença em uma frase e pergunte qual a pessoa prefere.
 
+## Como decidir o porte
+
+Defina **pequeno**, **médio** ou **grande** com [`padroes/porte-do-projeto.md`](../../padroes/porte-do-projeto.md). Na dúvida, o menor. Não sugira login, pagamento, nuvem ou painel se a pessoa não falou nisso.
+
 ## O que cada tipo carrega
 
 | Tipo | Design system | Checklists | Skills extras |
@@ -39,16 +45,18 @@ Se ficar entre dois tipos, explique a diferença em uma frase e pergunte qual a 
 | Desktop | `twenty-style` | `saas-pre-lancamento` (partes que se aplicam) | `owasp-security` |
 | Script | — | — | `padroes/back-end.md` |
 
-Os padrões de `padroes/` que valem para cada tipo estão na tabela da seção 4 do [`AGENTS.md`](../../AGENTS.md).
+Os padrões de `padroes/` que valem para cada porte estão na tabela da seção 4 do [`AGENTS.md`](../../AGENTS.md).
 
 ## Saída da triagem
 
-Feche com um resumo de no máximo seis linhas e peça confirmação:
+Feche com um resumo de no máximo oito linhas e peça confirmação:
 
 ```
 Problema:  …
 Usuário:   …
 Tipo:      Sistema
+Porte:     Médio, porque a equipe usa todo dia
+Pronto:    bibliotecas que vamos aproveitar
 Visual:    twenty-style
 Login:     Sim, dois perfis (admin e operador)
 Sucesso:   …

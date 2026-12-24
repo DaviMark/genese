@@ -6,13 +6,23 @@ Tudo o que o Gênese usa, para que serve e como instalar. O script [`scripts/ins
 
 ### Já configurado neste repositório (Claude Code)
 
-Quem abre o Gênese no Claude Code e confia na pasta já recebe três itens:
+O repositório já declara três itens para o Claude Code:
 
 | Item | Onde está |
 |---|---|
 | Superpowers (inclui `brainstorming`) | Plugin declarado em `.claude/settings.json` |
 | caveman | Plugin declarado em `.claude/settings.json`; começa desligado por causa de `.caveman/config.json` |
 | graphify | Skill copiada em `.claude/skills/graphify` |
+
+O graphify funciona direto. Os plugins são oferecidos quando você confia na pasta. Se aparecer o aviso de que um deles não está instalado, rode uma vez:
+
+```bash
+claude plugin install superpowers@superpowers-marketplace --scope project
+```
+
+```bash
+claude plugin install caveman@caveman --scope project
+```
 
 As instruções abaixo valem para os outros agentes e para usar as skills em outros projetos.
 
