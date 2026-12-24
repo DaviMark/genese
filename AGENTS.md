@@ -88,11 +88,11 @@ Só passe adiante quando a pessoa confirmar o tipo e o porte. Só construa quand
 ```bash
 tmp=$(mktemp -d)
 git clone --depth 1 https://github.com/DaviMark/genese.git "$tmp/genese"
-rm -rf "$tmp/genese/.git" "$tmp/genese/README.md" "$tmp/genese/CONTRIBUTING.md" "$tmp/genese/LICENSE"
+rm -rf "$tmp/genese/.git" "$tmp/genese/README.md" "$tmp/genese/CONTRIBUTING.md" "$tmp/genese/LICENSE" "$tmp/genese/docs/imagens"
 (cd "$tmp/genese" && tar cf - .) | tar xf - --skip-old-files
 ```
 
-   No Windows ou macOS sem essa opção do `tar`, copie do mesmo jeito: tudo menos esses quatro itens, sem sobrescrever.
+   No Windows ou macOS sem essa opção do `tar`, copie do mesmo jeito: tudo menos esses cinco itens, sem sobrescrever.
 3. **Já existia um arquivo com o mesmo nome,** como `AGENTS.md` ou `CLAUDE.md`? Mantenha o do projeto, mostre a diferença e pergunte como juntar.
 4. **Comece a conversa** da seção 1. O `README.md` do projeto nasce depois do plano aprovado, seguindo [`padroes/documentacao.md`](padroes/documentacao.md).
 
