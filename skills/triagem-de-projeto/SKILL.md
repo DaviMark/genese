@@ -5,7 +5,7 @@ description: Use no início de qualquer trabalho novo, antes de planejar ou escr
 
 # Triagem de projeto
 
-O objetivo é **não construir a coisa errada**. Um site bonito não resolve um problema que pedia uma planilha. Use junto com a skill `brainstorming` do Superpowers.
+O objetivo é **não construir a coisa errada**. Um site bonito não resolve um problema que pedia uma planilha. Use junto com a skill `brainstorming` do Superpowers, se estiver instalada.
 
 ## Como conduzir
 
@@ -17,6 +17,8 @@ Faça **uma pergunta por vez** e espere a resposta. Não despeje um questionári
 4. **Dados.** "A pessoa vai cadastrar ou editar informação, ou só consultar?"
 5. **Acesso.** "Precisa de login? Mais de um perfil de acesso?"
 6. **Sucesso.** "Como você vai saber que funcionou?"
+
+**A pessoa não sabe a resposta do cliente?** Escreva a pergunta pronta para ela mandar e siga com uma suposição, marcada como suposição.
 
 Pare de perguntar assim que der para decidir. Em ideia simples, duas ou três respostas bastam; o resto você propõe e a pessoa corrige.
 
@@ -61,5 +63,9 @@ Visual:    twenty-style
 Login:     Sim, dois perfis (admin e operador)
 Sucesso:   …
 
-Posso seguir para o plano?
+Suposições: o que falta o cliente confirmar
+
+Posso fazer uma tela simples para o cliente ver?
 ```
+
+Aprovado o resumo, crie o `PROJETO.md` e siga para [`mostrar-ao-cliente`](../mostrar-ao-cliente/SKILL.md).

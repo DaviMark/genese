@@ -6,6 +6,7 @@ Documento bom responde a uma pergunta de alguém, e a resposta está **na primei
 
 | Arquivo | Pergunta que responde | Quando |
 |---|---|---|
+| `PROJETO.md` | Onde paramos e o que foi combinado? | Sempre; modelo no [`AGENTS.md`](../AGENTS.md) |
 | `README.md` | O que é e como rodo? | Sempre |
 | `docs/spec.md` | O que vamos construir e por quê? | Antes do plano |
 | `docs/plano.md` | Em que ordem? | Antes do código |

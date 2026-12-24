@@ -29,6 +29,41 @@ Depois de pronto, **corte**: se a pessoa entende sem aquilo, tire. O detalhe con
 
 ---
 
+## Memória do projeto: `PROJETO.md`
+
+Todo projeto tem um `PROJETO.md` na raiz. É por ele que **qualquer chat, em qualquer IA, continua de onde o outro parou**.
+
+- **Ao começar:** leia antes de tudo. Diga em uma frase onde o projeto está e continue daí. Não repita a triagem nem reabra o que já foi decidido.
+- **Se não existir:** crie assim que o resumo da triagem for aprovado, em qualquer porte. Projeto antigo sem o arquivo? Monte a partir do código e peça confirmação.
+- **Durante e ao terminar:** atualize a cada decisão e antes de encerrar, no mesmo commit do trabalho.
+- **Se ele discordar do código,** vale o código. Avise e corrija o arquivo.
+
+```markdown
+# Nome do projeto
+Uma frase: o que faz e para quem.
+
+**Agora:** o que está pronto e funcionando
+**Próximo passo:** uma ação, clara para quem chegou hoje
+**Como rodar:** um comando
+
+## Combinado
+- Tipo e porte: sistema pequeno, local
+- O cliente precisa: …
+- Sucesso é: …
+- Fica de fora: …
+- Aprovação da tela: quem e quando, ou "ainda não"
+
+## Decisões
+- 2026-12-24: SQLite, porque só uma pessoa usa.
+
+## Em aberto
+- Pergunta sem resposta e quem responde
+```
+
+Cabe em uma página: troque o que mudou, não acumule histórico. **Nunca** coloque senha, chave ou dado pessoal de cliente.
+
+---
+
 ## 1. Antes de qualquer código: converse
 
 Nunca comece escrevendo código. Todo trabalho novo começa pela skill [`skills/triagem-de-projeto`](skills/triagem-de-projeto/SKILL.md), junto com a skill `brainstorming` do Superpowers.
@@ -41,7 +76,9 @@ Na conversa, descubra:
 4. **Qual é o porte**: pequeno, médio ou grande, seguindo [`padroes/porte-do-projeto.md`](padroes/porte-do-projeto.md).
 5. **O que é sucesso** para essa entrega.
 
-Só passe para o plano quando a pessoa confirmar o tipo e o porte. Só passe para o código quando ela aprovar o plano.
+**Quem conversa com você costuma ser a ponte com o cliente.** Se ela não souber uma resposta, não invente: escreva a pergunta pronta para ela mandar ao cliente e siga com uma suposição marcada como suposição.
+
+Só passe adiante quando a pessoa confirmar o tipo e o porte. Só construa quando a tela estiver aprovada e o plano também.
 
 ### Se a pessoa mandou o link do Gênese para começar um projeto
 
@@ -63,21 +100,24 @@ rm -rf "$tmp/genese/.git" "$tmp/genese/README.md" "$tmp/genese/CONTRIBUTING.md" 
 
 ## 2. O fluxo
 
-| Etapa | O que fazer | Skill |
+| Etapa | O mínimo, sempre | Skill que melhora |
 |---|---|---|
-| 1. Triagem | Conversar e decidir o tipo e o porte | `triagem-de-projeto` + `brainstorming` |
-| 2. Plano | Escrever spec e plano; pedir aprovação | `writing-plans` |
-| 3. Design | Escolher o design system e planejar as telas | `design-systems/` + `impeccable` |
-| 4. Construção | Implementar com teste antes do código | `test-driven-development` + `padroes/` |
-| 5. Motion | Animar só onde ajuda | skills do Emil Kowalski |
-| 6. Ver | Abrir no navegador, tirar print e corrigir | Playwright ou Chrome DevTools |
-| 7. Auditoria | Rodar regras e checklists | `web-design-guidelines` + `owasp-security` + `checklists/` |
-| 8. Review | Revisar antes de finalizar | `requesting-code-review` |
-| 9. Finalizar | Fechar a branch | `finishing-a-development-branch` |
+| 1. Conversar | Uma pergunta por vez. Fechar com um resumo de tipo, porte e sucesso | `triagem-de-projeto`, `brainstorming` |
+| 2. Escolher o visual | Seguir a seção 3 | `impeccable` |
+| 3. **Mostrar** | Tela simples, com dados inventados. **Parar até o cliente aprovar** | [`mostrar-ao-cliente`](skills/mostrar-ao-cliente/SKILL.md) |
+| 4. Planejar | Passos pequenos, na ordem, com o que prova que cada um funciona. Pedir aprovação | `writing-plans` |
+| 5. Construir | Um passo por vez: teste que falha, código, teste que passa | `test-driven-development` |
+| 6. Animar | Só para mostrar o resultado de uma ação, em até 300 ms | skills do Emil Kowalski |
+| 7. Ver | Abrir de verdade, no celular e no computador, olhar o print e corrigir | Playwright ou Chrome DevTools |
+| 8. Conferir | Checklist do tipo e "Como conferir" dos padrões usados | `web-design-guidelines`, `owasp-security` |
+| 9. Revisar | Reler tudo que mudou procurando erro, sobra e caso esquecido | `requesting-code-review` |
+| 10. Entregar | Atualizar o `PROJETO.md`, juntar a branch e dizer o que ficou de fora | `finishing-a-development-branch` |
 
-**No projeto pequeno, o fluxo encurta:** conversa, resumo de até 10 linhas aprovado, construção, teste da regra principal e conferência na tela. Dispense spec em arquivo, `writing-plans`, subagentes, motion e branch separada, mesmo que uma skill peça.
+**Skill não instalada? A etapa continua.** Faça o mínimo da tabela e avise em uma frase. Nunca pule a etapa em silêncio nem pare por causa disso. As skills da pasta `skills/` são arquivos deste repositório: leia o `SKILL.md` direto.
 
-Para bug, comece pela skill `systematic-debugging`, não pelo código.
+**No projeto pequeno, o fluxo encurta:** conversa, resumo de até 10 linhas aprovado, tela aprovada, construção, teste da regra principal e conferência na tela. O `PROJETO.md` guarda o resumo. Dispense plano em arquivo, `writing-plans`, subagentes, animação e branch separada, mesmo que uma skill peça.
+
+**Para bug,** não comece pelo código: repita o erro, ache a causa, escreva um teste que falha e só então corrija. A skill `systematic-debugging` ajuda.
 
 ---
 
@@ -176,4 +216,5 @@ Não diga "pronto" sem:
 3. Fazer o teste dos 5 segundos em cada tela e documento novo e escrever as três respostas.
 4. Rodar o checklist do tipo de projeto, em [`checklists/`](checklists). No pequeno, só os itens que fazem sentido.
 5. Rodar a seção "Como conferir" de cada padrão listado no plano.
-6. Listar o que ficou de fora, se algo ficou.
+6. Atualizar o `PROJETO.md`: um chat novo, lendo só ele, sabe o que fazer?
+7. Listar o que ficou de fora, se algo ficou.

@@ -20,7 +20,8 @@ Você conta a ideia, e a IA pergunta, planeja, constrói e confere.
 | Sem o Gênese | Com o Gênese |
 |---|---|
 | Você explica tudo de novo a cada projeto | A IA já lê as regras ao abrir |
-| Ela sai escrevendo código | Ela conversa primeiro e espera você aprovar |
+| Ela sai escrevendo código | Ela conversa primeiro e mostra uma tela antes de construir |
+| Chat novo não sabe de nada | Qualquer chat continua de onde o outro parou |
 | Tela com cara de IA | Visual limpo, já definido |
 | Estrutura gigante para uma ideia pequena | Estrutura do tamanho do projeto |
 
@@ -38,7 +39,11 @@ Copie as regras para cá e siga o AGENTS.md.
 Quero controlar meus gastos, só no meu computador, com uns gráficos.
 ```
 
-**3. Aprove o resumo.** Ela copia as regras, faz poucas perguntas e mostra o que vai fazer. Só começa depois do seu sim.
+**3. Aprove o resumo.** Ela copia as regras, faz poucas perguntas e diz o que vai fazer.
+
+**4. Mostre ao cliente.** Ela faz uma tela simples e a mensagem pronta para você mandar. Só constrói depois do sim.
+
+**Vai continuar outro dia?** Abra qualquer chat no projeto e diga "continue". O que foi combinado fica no `PROJETO.md`.
 
 <details>
 <summary><b>Primeira vez nesta máquina?</b> Instale as skills de apoio</summary>

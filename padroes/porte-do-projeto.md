@@ -17,7 +17,7 @@ Vale o porte em que cair a maioria das respostas. **Na dúvida entre dois, fique
 
 | | Pequeno | Médio | Grande |
 |---|---|---|---|
-| **Plano** | Resumo de até 10 linhas na conversa | Spec e plano curtos em `docs/` | Spec, plano e registro de decisões |
+| **Plano** | Resumo de até 10 linhas, guardado no `PROJETO.md` | Spec e plano curtos em `docs/` | Spec, plano e registro de decisões |
 | **Tela** | HTML com biblioteca pronta; Streamlit só para ver dados | HTML, CSS e JavaScript com bibliotecas prontas | React com componentes prontos |
 | **Back-end** | Nenhum, ou Python em um só processo | FastAPI | FastAPI, com fila ou cache se a medição pedir |
 | **Dados** | Arquivo ou SQLite | SQL Server | SQL Server, com alta disponibilidade |
@@ -47,7 +47,7 @@ No pequeno:
 - Servidor local escuta só em `127.0.0.1`, nunca em `0.0.0.0`.
 - SQLite: `PRAGMA foreign_keys = ON`, dinheiro em centavos (inteiro) e cópia de segurança com o comando de backup do SQLite, não copiando o arquivo aberto.
 - **Não ofereça** login, pagamento, nuvem, Docker, CI, painel de administração ou vários idiomas se a pessoa não pediu.
-- Não crie spec em arquivo, subagentes nem várias rodadas de revisão. O resumo aprovado na conversa basta.
+- Não crie spec em arquivo, subagentes nem várias rodadas de revisão. O resumo aprovado, no `PROJETO.md`, basta.
 
 ## O que vale em qualquer porte
 

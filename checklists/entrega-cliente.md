@@ -2,6 +2,11 @@
 
 Os itens a conferir antes de mandar o link.
 
+## O cliente
+- [ ] Aprovou a tela antes da construção
+- [ ] Fez sozinho a tarefa principal, com um caso real
+- [ ] Tudo que foi combinado no `PROJETO.md` está pronto ou foi avisado
+
 ## Desempenho
 - [ ] Pixels e scripts de rastreamento (Google Ads, Meta Ads, GA4, Clarity) só carregam depois da primeira interação
 - [ ] Imagens em WebP, comprimidas e com `loading="lazy"`
