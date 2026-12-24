@@ -17,6 +17,8 @@ Cada seção responde a uma pergunta que o visitante faz, nesta ordem:
 | 5 | "E se eu tiver dúvida?" | Perguntas frequentes com as principais objeções |
 | 6 | "Como começo?" | Chamada final, com um único próximo passo |
 
+Para o site ser encontrado no Google e nas IAs, ver [`seo.md`](seo.md).
+
 ## Visual
 
 - **Tipografia faz o trabalho pesado.** Título grande e firme, texto confortável de ler (16 a 18px, linha de 1.5 a 1.7).

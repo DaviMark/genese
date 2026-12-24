@@ -33,7 +33,9 @@ Base para todo projeto com login, dados pessoais ou dados da empresa. A skill `o
 
 ## Segredos
 
-- [ ] Senhas, tokens e chaves só no `.env`.
+Regras completas em [`configuracao-e-segredos.md`](configuracao-e-segredos.md).
+
+- [ ] Senhas, tokens e chaves no `.env` local e em cofre nos outros ambientes, nunca no código.
 - [ ] `.env` no `.gitignore`.
 - [ ] Nenhum segredo no front-end.
 - [ ] Chaves de produção diferentes das de desenvolvimento.
@@ -54,6 +56,8 @@ Regras completas em [`privacidade-lgpd.md`](privacidade-lgpd.md).
 - [ ] Backup do banco com teste de restauração.
 
 ## Dependências
+
+Regras completas em [`dependencias.md`](dependencias.md).
 
 - [ ] Versões fixadas no `requirements.txt` e no `package.json`.
 - [ ] Verificação periódica de vulnerabilidades (`pip-audit`, `npm audit`).

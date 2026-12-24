@@ -39,6 +39,12 @@ Peça ao agente: *"Audite o sistema contra `checklists/saas-pre-lancamento.md`, 
 - [ ] Seção "Como conferir" de [`ci-cd.md`](../padroes/ci-cd.md)
 - [ ] Seção "Como conferir" de [`observabilidade.md`](../padroes/observabilidade.md)
 - [ ] Seção "Como conferir" de [`privacidade-lgpd.md`](../padroes/privacidade-lgpd.md)
+- [ ] Seção "Como conferir" de [`api.md`](../padroes/api.md)
+- [ ] Seção "Como conferir" de [`dados-e-migracoes.md`](../padroes/dados-e-migracoes.md)
+- [ ] Seção "Como conferir" de [`erros-e-resiliencia.md`](../padroes/erros-e-resiliencia.md)
+- [ ] Seção "Como conferir" de [`dependencias.md`](../padroes/dependencias.md)
+- [ ] Seção "Como conferir" de [`configuracao-e-segredos.md`](../padroes/configuracao-e-segredos.md)
+- [ ] Seção "Como conferir" de [`backup-e-recuperacao.md`](../padroes/backup-e-recuperacao.md)
 
 ## SEO e compartilhamento (páginas públicas)
 - [ ] Sitemap e `robots.txt`

@@ -71,16 +71,25 @@ Os padrões ficam em [`padroes/`](padroes). **Leia só os que valem para o tipo 
 | [`qualidade-e-testes.md`](padroes/qualidade-e-testes.md) | ● | ● | ● | ● |
 | [`documentacao.md`](padroes/documentacao.md) | ● | ● | ● | ● |
 | [`seguranca.md`](padroes/seguranca.md) | ● | ● | ● | ● |
+| [`dependencias.md`](padroes/dependencias.md) | ○ | ● | ● | ○ |
+| [`configuracao-e-segredos.md`](padroes/configuracao-e-segredos.md) | ○ | ● | ● | ○ |
+| [`erros-e-resiliencia.md`](padroes/erros-e-resiliencia.md) | ○ | ● | ● | ● |
 | [`front-end.md`](padroes/front-end.md) | ● | ● | ● | — |
 | [`acessibilidade.md`](padroes/acessibilidade.md) | ● | ● | ● | — |
 | [`performance.md`](padroes/performance.md) | ● | ● | ○ | ○ |
+| [`internacionalizacao.md`](padroes/internacionalizacao.md) | ○ | ● | ● | ○ |
 | [`estilo-de-site.md`](padroes/estilo-de-site.md) | ● | — | — | — |
+| [`seo.md`](padroes/seo.md) | ● | ○ | — | — |
 | [`arquitetura.md`](padroes/arquitetura.md) | ○ | ● | ● | — |
 | [`system-design.md`](padroes/system-design.md) | — | ● | ○ | — |
 | [`back-end.md`](padroes/back-end.md) | ○ | ● | ● | ● |
+| [`api.md`](padroes/api.md) | ○ | ● | ○ | — |
+| [`dados-e-migracoes.md`](padroes/dados-e-migracoes.md) | ○ | ● | ○ | ○ |
 | [`privacidade-lgpd.md`](padroes/privacidade-lgpd.md) | ○ | ● | ○ | ○ |
 | [`observabilidade.md`](padroes/observabilidade.md) | ○ | ● | ○ | ○ |
 | [`ci-cd.md`](padroes/ci-cd.md) | ○ | ● | ○ | ○ |
+| [`backup-e-recuperacao.md`](padroes/backup-e-recuperacao.md) | ○ | ● | ○ | — |
+| [`versionamento.md`](padroes/versionamento.md) | — | ● | ● | — |
 
 ● sempre · ○ se o projeto tiver o assunto (por exemplo, site com formulário guarda dado pessoal e pede `privacidade-lgpd.md`) · — não se aplica
 
@@ -104,7 +113,7 @@ Várias skills tratam do mesmo assunto. Quando discordarem:
 | Princípios de UX | `leis-de-ux` | `designer-skills` |
 | Auditoria visual | `web-design-guidelines` | — |
 | Segurança | `owasp-security` | OWASP Secure Agent Playbook (só se houver agente de IA) |
-| SEO | `claude-seo` | `checklists/seo-e-geo.md` |
+| SEO | `claude-seo` | `padroes/seo.md`, `checklists/seo-e-geo.md` |
 
 ---
 

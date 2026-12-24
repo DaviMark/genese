@@ -111,7 +111,7 @@ O agente **não** sai escrevendo código. Primeiro ele conversa com você pra en
 |---|---|
 | [`AGENTS.md`](AGENTS.md) | **As instruções que o agente lê.** O coração do Gênese. |
 | [`skills/`](skills) | Skills próprias: triagem de projeto, leis de UX e tela de login |
-| [`padroes/`](padroes) | O que usar, o que não usar e como conferir: código, testes, arquitetura, system design, segurança, LGPD, acessibilidade, performance, CI/CD, logs e documentação |
+| [`padroes/`](padroes) | O que usar, o que não usar e como conferir: código, testes, arquitetura, API, banco de dados, erros, dependências, segurança, LGPD, acessibilidade, performance, SEO, idiomas, CI/CD, logs, backup, versões e documentação |
 | [`design-systems/`](design-systems) | Referências visuais, incluindo o estilo Twenty |
 | [`checklists/`](checklists) | O que conferir antes de lançar ou entregar |
 | [`docs/`](docs) | Lista completa de skills e MCPs, e como os agentes se encaixam |

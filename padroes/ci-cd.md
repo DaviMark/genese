@@ -67,10 +67,10 @@ Teste de integração com SQL Server pede também um banco de teste no CI (um *s
 ## Publicação
 
 - **Voltar atrás é parte do plano.** Antes de publicar, escreva como desfazer e quanto tempo leva.
-- **Banco muda em duas etapas:** primeiro adicione o novo, publique, e só depois remova o antigo. Assim a versão anterior continua funcionando.
+- **Banco muda em duas etapas:** primeiro adicione o novo, publique, e só depois remova o antigo. Assim a versão anterior continua funcionando. Ver [`dados-e-migracoes.md`](dados-e-migracoes.md).
 - **Backup antes de migração** em produção.
 - **Depois de publicar,** confira o `/health`, os erros e o caminho principal.
-- Cada versão publicada ganha uma tag: `v1.4.0`.
+- Versão, tag e changelog: ver [`versionamento.md`](versionamento.md).
 
 ## Segredos
 

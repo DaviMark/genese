@@ -12,7 +12,7 @@ Documento bom responde a uma pergunta de alguém. Se ninguém vai perguntar, nã
 | `docs/decisoes/` | Por que foi feito assim? | A cada decisão que alguém vai questionar |
 | `docs/operacao.md` | Como publico, volto atrás e resolvo problema? | Sistema em produção |
 | `docs/dados-pessoais.md` | Que dado pessoal guardamos? | Se houver dado pessoal |
-| `CHANGELOG.md` | O que mudou em cada versão? | Se houver versões |
+| `CHANGELOG.md` | O que mudou em cada versão? | Se houver versões; ver [`versionamento.md`](versionamento.md) |
 
 O modelo do registro de decisões está em [`arquitetura.md`](arquitetura.md).
 

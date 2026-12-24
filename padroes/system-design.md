@@ -34,19 +34,11 @@ Cada peça a mais precisa de um problema real e medido:
 
 ## Integração com outros sistemas
 
-- Toda chamada externa tem **tempo limite**. Nunca espere para sempre.
-- Tente de novo só erro temporário, no máximo três vezes, com espera crescente.
-- Operação que grava ou cobra precisa ser **idempotente**: repetir não pode duplicar.
-- Se o outro sistema cair, a tela explica o que houve e o resto continua funcionando.
-- Webhook recebido: valide a assinatura, responda rápido e processe depois.
+Para cada sistema externo, a spec diz o que acontece quando ele falha. Tempo limite, novas tentativas, idempotência e webhooks: ver [`erros-e-resiliencia.md`](erros-e-resiliencia.md). Contrato das rotas: ver [`api.md`](api.md).
 
 ## Dados
 
-- Defina a chave única de cada entidade no banco, não só no código.
-- Regra que não pode ser quebrada vira restrição no banco (`UNIQUE`, `FOREIGN KEY`, `CHECK`).
-- Data e hora gravadas em UTC; converta só na tela.
-- Dinheiro em `DECIMAL`, nunca em `FLOAT`.
-- Mudança de estrutura do banco sempre por script de migração versionado.
+Modelagem, tipos e migrações: ver [`dados-e-migracoes.md`](dados-e-migracoes.md). Backup e tempo de recuperação: ver [`backup-e-recuperacao.md`](backup-e-recuperacao.md).
 
 ## Não use
 
