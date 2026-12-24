@@ -9,7 +9,7 @@ Pare no primeiro que resolver:
 1. **Já está no projeto.** Procure antes de criar.
 2. **O navegador ou a linguagem já faz:** `<dialog>`, `<input type="date">`, `Intl`, `sqlite3`.
 3. **Biblioteca do catálogo abaixo.**
-4. **Outra biblioteca**, conferida por [`dependencias.md`](dependencias.md).
+4. **Outra biblioteca**, conferida pela lista "Antes de usar uma fora do catálogo".
 5. **Código próprio**, só para o que é a regra do negócio ou para uma função pequena.
 
 Biblioteca cuida do que é comum: tabela, gráfico, data, planilha, senha. O código do projeto cuida do que só ele tem.
@@ -59,14 +59,21 @@ Biblioteca cuida do que é comum: tabela, gráfico, data, planilha, senha. O có
 
 Conferido em 24/12/2026: todas têm licença gratuita que permite uso comercial. Confirme versão e licença no registro oficial antes de usar.
 
+## Antes de usar uma fora do catálogo
+
+- **O nome existe?** IA às vezes inventa pacote, e há quem publique código malicioso com esses nomes. Confirme no registro oficial e no repositório do projeto.
+- **Está viva?** Versão nos últimos 12 meses, ou pequena e estável.
+- **A licença permite?** MIT, BSD, Apache e ISC: pode. LGPL e MPL: registre e confirme. GPL e AGPL em produto fechado, ou sem licença: pare e pergunte.
+- **Tem falha de segurança conhecida** sem correção? Não use.
+
 ## Como usar bem
 
 - Liste as bibliotecas no plano, com o motivo de cada uma. Aprovado o plano, pode instalar.
 - **Uma por função.** Não junte Bootstrap com Tailwind, nem Chart.js com ECharts.
-- Use o que ela oferece antes de personalizar. Se precisar brigar com ela, é a errada.
+- Se precisar brigar com ela, é a errada.
 - Leia a documentação da versão instalada; não escreva a chamada de memória.
 - Ajuste cores, fonte e espaçamento pelos tokens, para não ficar com cara de modelo pronto.
-- Biblioteca de tela não garante acessibilidade: teste com teclado.
+- Versão exata fixada, com arquivo de trava no Git. Falha grave de segurança: atualize logo. O resto, uma vez por mês.
 
 ## Economia
 

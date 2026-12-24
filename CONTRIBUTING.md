@@ -4,7 +4,7 @@ Obrigado por querer melhorar o Gênese.
 
 ## A regra de ouro
 
-**Se não melhora o resultado final, não entra.** Skill demais confunde o agente. Antes de propor algo, pergunte: isso faz o agente entregar algo melhor, ou só adiciona texto?
+**Se não melhora o resultado final, não entra.** Skill demais confunde o agente. Antes de propor algo, pergunte: isso faz o agente entregar algo melhor, ou só adiciona texto? Antes de criar um padrão novo em `padroes/`, tente encaixar a regra em um que já existe.
 
 ## Como propor uma mudança
 

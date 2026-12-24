@@ -33,12 +33,11 @@ Base para todo projeto com login, dados pessoais ou dados da empresa. A skill `o
 
 ## Segredos
 
-Regras completas em [`configuracao-e-segredos.md`](configuracao-e-segredos.md).
-
-- [ ] Senhas, tokens e chaves no `.env` local e em cofre nos outros ambientes, nunca no código.
-- [ ] `.env` no `.gitignore`.
-- [ ] Nenhum segredo no front-end.
-- [ ] Chaves de produção diferentes das de desenvolvimento.
+- [ ] No `.env` local e em cofre nos outros ambientes. Nunca no código, no chat ou no log.
+- [ ] `.env` no `.gitignore`, e nenhum segredo no front-end: tudo que vai para o navegador é público.
+- [ ] Um segredo por ambiente, com a menor permissão possível. O usuário do banco não é administrador.
+- [ ] Vazou? **Troque primeiro.** Apagar do Git não resolve. Depois, confira nos logs se foi usado.
+- [ ] O agente não pede segredo na conversa. Se achar um exposto, diz onde está, sem repetir o valor.
 
 ## Transporte e headers
 
@@ -57,10 +56,8 @@ Regras completas em [`privacidade-lgpd.md`](privacidade-lgpd.md).
 
 ## Dependências
 
-Regras completas em [`dependencias.md`](dependencias.md).
-
-- [ ] Versões fixadas no `requirements.txt` e no `package.json`.
-- [ ] Verificação periódica de vulnerabilidades (`pip-audit`, `npm audit`).
+- [ ] Seguem os cuidados de [`bibliotecas.md`](bibliotecas.md).
+- [ ] `pip-audit` ou `npm audit` sem falha alta ou crítica.
 
 ## Projetos com agentes de IA
 

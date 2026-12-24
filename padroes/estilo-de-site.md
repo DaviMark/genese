@@ -6,6 +6,8 @@ Site **moderno, mas contido**. Ele existe para apresentar algo e abrir uma conve
 
 ## Storytelling
 
+A primeira tela, sozinha, passa no teste dos 5 segundos do [`AGENTS.md`](../AGENTS.md). O resto do site só aprofunda.
+
 Cada seção responde a uma pergunta que o visitante faz, nesta ordem:
 
 | # | Pergunta do visitante | Seção |

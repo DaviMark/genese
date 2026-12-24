@@ -54,6 +54,7 @@ Todo valor visual vem de uma variável CSS em `tokens.css`. Nunca escreva cor ou
 - **Imagens:** WebP, `loading="lazy"` fora da primeira dobra, `width` e `height` sempre definidos.
 - **Estados:** todo componente com dados tem os estados carregando, vazio, erro e sucesso.
 - **Sem dados sensíveis** em `localStorage`.
+- **Formato brasileiro:** `lang="pt-BR"`, data, número e moeda com `Intl`, hora mostrada em `America/Sao_Paulo` (ou no fuso da pessoa), vírgula aceita como decimal e busca que ignora acento.
 - **`prefers-reduced-motion`** respeitado em toda animação.
 
 ## Nomes

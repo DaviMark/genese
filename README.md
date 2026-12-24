@@ -2,140 +2,92 @@
 
 # Gênese
 
-**Ponto de partida pra qualquer projeto feito com IA.**
+**Comece qualquer projeto com a IA já sabendo o que fazer.**
 
-Crie um projeto a partir dele, abra seu agente e ele já sabe como a gente trabalha:
-como planejar, que visual seguir, que padrões de código usar e o que conferir antes de entregar.
+Um modelo de projeto com as regras prontas: conversa, visual, código e segurança.
+Você conta a ideia, e a IA pergunta, planeja, constrói e confere.
 
-Funciona com **Claude Code · Codex · Gemini CLI · Antigravity · GitHub Copilot**
+[**Criar meu projeto →**](https://github.com/new?template_name=genese&template_owner=DaviMark)
+
+<sub>Funciona com Claude Code · Codex · Gemini CLI · Antigravity · GitHub Copilot</sub>
 
 </div>
 
 ---
 
-## Por que existe
+## O que muda
 
-Todo projeto novo começava do mesmo jeito: colar princípios de design, regras de UX, padrão de back-end e checklist no chat, de novo. O Gênese junta tudo num lugar só. O agente lê, segue e não precisa ouvir a mesma coisa duas vezes.
+| Sem o Gênese | Com o Gênese |
+|---|---|
+| Você explica tudo de novo a cada projeto | A IA já lê as regras ao abrir |
+| Ela sai escrevendo código | Ela conversa primeiro e espera você aprovar |
+| Tela com cara de IA | Visual limpo, já definido |
+| Estrutura gigante para uma ideia pequena | Estrutura do tamanho do projeto |
 
 ---
 
 ## Como usar
 
-**1. Crie o repositório do seu projeto a partir do Gênese**
+**1. Crie o projeto.** Clique em [**Criar meu projeto**](https://github.com/new?template_name=genese&template_owner=DaviMark), dê um nome e pronto: ele nasce separado, com todas as regras dentro.
 
-[**Usar o Gênese como template →**](https://github.com/new?template_name=genese&template_owner=DaviMark)
+**2. Abra o projeto novo na sua IA.** Na web, escolha o repositório que você acabou de criar. No computador, clone e abra a pasta dele.
 
-Ou, na página do repositório, clique em **Use this template** e depois em **Create a new repository**. Escolha o nome e se ele será público ou privado. O projeto nasce separado do Gênese, com todas as instruções dentro.
+**3. Conte o que você quer.**
 
-Depois, abra o repositório novo no seu agente ou clone na sua máquina:
+> Quero controlar meus gastos, só no meu computador, com uns gráficos.
 
-```bash
-git clone https://github.com/SEU-USUARIO/meu-projeto.git
-cd meu-projeto
-```
+Ela responde com um resumo curto do que vai fazer. Você aprova, e só então começa.
 
-> Não clone o Gênese direto para começar um projeto: o clone continua ligado a ele, e o código novo pode ser enviado para o repositório errado.
+<details>
+<summary><b>Primeira vez nesta máquina?</b> Instale as skills de apoio</summary>
 
-**2. Instale as skills de terceiros** (só na primeira vez em cada máquina)
+Dentro da pasta do projeto:
 
 ```bash
-./scripts/instalar.sh        # Linux ou macOS
-.\scripts\instalar.ps1       # Windows
+./scripts/instalar.sh
 ```
 
-**3. Abra o agente e conte o que você quer construir**
+No Windows, use `.\scripts\instalar.ps1`. A lista completa está em [`docs/skills-e-mcps.md`](docs/skills-e-mcps.md).
 
-```
-Quero construir um sistema pra controlar as entregas da frota.
-```
+</details>
 
-O agente **não** sai escrevendo código. Primeiro ele conversa com você pra entender o problema e decidir o tipo e o tamanho do projeto. Só depois de você aprovar o plano é que começa a construção.
+> **Não clone o Gênese para começar um projeto.** O clone continua ligado a ele, e seu código pode ir para o lugar errado. Use o botão.
 
 ---
 
-## O que acontece por baixo
+## A IA escolhe o tamanho certo
 
-```
-  Você descreve a ideia
-          │
-          ▼
-  ┌─────────────────┐
-  │  1. Conversa    │  Entende o problema e decide o tipo:
-  │                 │  site, sistema, desktop, script ou nada
-  └────────┬────────┘
-           ▼
-  ┌─────────────────┐
-  │  2. Plano       │  Escreve o plano. Você aprova.
-  └────────┬────────┘
-           ▼
-  ┌─────────────────┐
-  │  3. Construção  │  Código com teste, seguindo os padrões
-  └────────┬────────┘
-           ▼
-  ┌─────────────────┐
-  │  4. Conferência │  Abre no navegador, tira print,
-  │                 │  roda os checklists e corrige
-  └────────┬────────┘
-           ▼
-      Entrega
-```
-
----
-
-## Cada tipo de projeto segue um caminho
-
-| Tipo | Quando | Visual |
+| | Para | O que você recebe |
 |---|---|---|
-| **Site** | Apresentar algo, contar uma história, converter | Um design system de referência (Stripe, Linear, Apple…) |
-| **Sistema** | Cadastro, configuração, operação, painel | Estilo Twenty CRM |
-| **Desktop** | Programa que roda no computador, sem navegador | Estilo Twenty CRM |
-| **Script** | Automação que roda e termina | — |
-| **Nada** | O problema se resolve sem código | — |
+| **Pequeno** | Algo seu, uma ideia, uma automação | Roda no seu computador, com poucos arquivos |
+| **Médio** | Uma equipe | Servidor, login e testes |
+| **Grande** | Muitos clientes | Estrutura completa, com monitoramento |
 
-### E o tamanho certo
-
-| Porte | Exemplo | O que o agente faz |
-|---|---|---|
-| **Pequeno** | Ferramenta local, script, teste de ideia | Resumo curto, poucos arquivos, roda na sua máquina |
-| **Médio** | Sistema de uma equipe | Plano, servidor, login e testes |
-| **Grande** | Produto com muitos clientes | Estrutura completa, com CI/CD, monitoramento e auditoria |
-
-O agente propõe o menor porte que resolve e só cresce quando houver motivo.
+Ela sempre propõe o menor que resolve. E, se uma planilha bastar, ela diz.
 
 ---
 
-## As regras que nunca mudam
+## O que nunca muda
 
-- **Sem cara de IA.** Nada de gradiente roxo, brilho ou efeito sem motivo.
-- **Moderno, mas contido.** O site conta uma história; a animação só entra quando ajuda.
-- **Experiência do usuário vem antes do efeito.**
-- **Login dividido meio a meio.** Prévia da plataforma à esquerda, formulário à direita. Nunca um card no meio da tela.
-- **Sistemas seguem o layout do Twenty CRM.**
-- **Segurança desde o primeiro commit.**
-- **Biblioteca pronta antes de criar do zero.**
-- **Estrutura do tamanho do projeto.**
+- **Olhou, entendeu.** Tudo se explica em 5 segundos.
+- **Nada começa sem você aprovar.**
+- **Pronto antes de criar do zero.** Usa boas bibliotecas gratuitas.
+- **Sem cara de IA.** Cadastros seguem o visual do [Twenty CRM](design-systems/twenty-style/DESIGN.md).
+- **Seguro desde o começo.**
 
 ---
 
-## O que tem aqui dentro
+## Quer mudar alguma regra?
 
-| Pasta | O que é |
+| Para mudar | Abra |
 |---|---|
-| [`AGENTS.md`](AGENTS.md) | **As instruções que o agente lê.** O coração do Gênese. |
-| [`skills/`](skills) | Skills próprias: triagem de projeto, leis de UX e tela de login |
-| [`padroes/`](padroes) | O que usar, o que não usar e como conferir: código, testes, arquitetura, API, banco de dados, erros, dependências, segurança, LGPD, acessibilidade, performance, SEO, idiomas, CI/CD, logs, backup, versões e documentação |
-| [`design-systems/`](design-systems) | Referências visuais, incluindo o estilo Twenty |
-| [`checklists/`](checklists) | O que conferir antes de lançar ou entregar |
-| [`docs/`](docs) | Lista completa de skills e MCPs, e como os agentes se encaixam |
-| [`scripts/`](scripts) | Instaladores das skills de terceiros |
+| Como a IA trabalha | [`AGENTS.md`](AGENTS.md) |
+| Como o código é feito | [`padroes/`](padroes) |
+| Como as telas ficam | [`design-systems/`](design-systems) |
+| O que é conferido no final | [`checklists/`](checklists) |
+| Como ela conduz a conversa, o login e a UX | [`skills/`](skills) |
 
----
-
-## Quer ajudar?
-
-Leia o [`CONTRIBUTING.md`](CONTRIBUTING.md). A regra é simples: **se não melhora o resultado final, não entra.**
-
----
+Para contribuir com o Gênese, veja o [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 <div align="center">
 <sub>Feito por <a href="https://github.com/DaviMark">Davi</a> · DM Inteligência de Dados</sub>

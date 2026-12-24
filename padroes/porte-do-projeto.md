@@ -57,9 +57,9 @@ O porte diminui a estrutura, nunca o cuidado. Se o projeto tiver um destes assun
 |---|---|
 | Fica aberto na internet com login, formulário ou envio de arquivo | [`seguranca.md`](seguranca.md) |
 | Guarda dado de outras pessoas | [`privacidade-lgpd.md`](privacidade-lgpd.md) |
-| Usa senha ou chave de API | [`configuracao-e-segredos.md`](configuracao-e-segredos.md) |
+| Usa senha ou chave de API | "Segredos" em [`seguranca.md`](seguranca.md) |
 | Recebe pagamento ou chama outro sistema | [`erros-e-resiliencia.md`](erros-e-resiliencia.md) |
-| Guarda dado que não dá para refazer | [`backup-e-recuperacao.md`](backup-e-recuperacao.md) |
+| Guarda dado que não dá para refazer | "Backup" em [`dados.md`](dados.md) |
 
 ## Crescer depois
 

@@ -1,6 +1,6 @@
 # Padrão de documentação
 
-Documento bom responde a uma pergunta de alguém. Se ninguém vai perguntar, não escreva.
+Documento bom responde a uma pergunta de alguém, e a resposta está **na primeira linha**. Se ninguém vai perguntar, não escreva.
 
 ## O que todo projeto tem
 
@@ -12,7 +12,7 @@ Documento bom responde a uma pergunta de alguém. Se ninguém vai perguntar, nã
 | `docs/decisoes/` | Por que foi feito assim? | A cada decisão que alguém vai questionar |
 | `docs/operacao.md` | Como publico, volto atrás e resolvo problema? | Sistema em produção |
 | `docs/dados-pessoais.md` | Que dado pessoal guardamos? | Se houver dado pessoal |
-| `CHANGELOG.md` | O que mudou em cada versão? | Se houver versões; ver [`versionamento.md`](versionamento.md) |
+| `CHANGELOG.md` | O que mudou em cada versão? | Se houver versões; ver [`codigo-e-git.md`](codigo-e-git.md) |
 
 O modelo do registro de decisões está em [`arquitetura.md`](arquitetura.md).
 
@@ -20,9 +20,9 @@ O modelo do registro de decisões está em [`arquitetura.md`](arquitetura.md).
 
 Nesta ordem:
 
-1. Uma frase: o que é e para quem.
-2. Print, se tiver tela.
-3. Como rodar, com comandos testados do zero.
+1. Uma frase: o que a pessoa ganha com aquilo.
+2. Print ou exemplo do resultado.
+3. Como usar, em até três passos, com comandos testados do zero.
 4. Variáveis de ambiente, apontando para o `.env.example`.
 5. Como rodar os testes.
 6. Onde está o resto da documentação.
@@ -33,7 +33,7 @@ Para cada problema que já aconteceu ou é provável:
 
 ```markdown
 ## O sistema não abre
-**Confira:** `/health/pronto` responde?
+**Confira:** `/health` responde?
 **Se responder 503:** o banco está fora. Veja se o serviço do SQL Server está de pé.
 **Se não resolver em 15 minutos:** acione [nome ou função].
 ```
@@ -42,6 +42,8 @@ Para cada problema que já aconteceu ou é provável:
 
 - Documentação muda **no mesmo commit** que o código.
 - Frase curta, voz ativa, um exemplo real.
+- O título já diz a resposta: "Volte para a versão anterior", não "Rollback".
+- Página de documentação: o que é, exemplo que dá para copiar, detalhes. Nessa ordem.
 - Explique a sigla na primeira vez.
 - Um assunto mora em um lugar só; os outros apontam para lá.
 - API: a documentação sai do próprio FastAPI. Descreva rotas e campos no código.

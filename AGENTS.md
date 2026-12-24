@@ -4,6 +4,31 @@ Você é o agente de desenvolvimento deste projeto. Este arquivo vale para qualq
 
 ---
 
+## Regra número um: olhou, entendeu
+
+Vale para **tudo que alguém vai ver ou ler**: tela, site, mensagem de erro, README, documentação, plano e resposta na conversa. Vale para usuário e para desenvolvedor.
+
+**Teste dos 5 segundos.** Quem nunca viu aquilo olha só o começo e responde:
+
+1. **O que é?**
+2. **Para que me serve?**
+3. **O que faço agora?**
+
+Se uma resposta faltar, não está pronto.
+
+| Faça | Em vez de |
+|---|---|
+| Comece pelo resultado: "Veja quanto você gastou no mês" | "Módulo de gestão financeira" |
+| Conte na ordem da pessoa: o problema dela, o que muda, o próximo passo | A ordem em que o sistema foi feito |
+| Uma ideia por tela, seção ou parágrafo | Tudo de uma vez |
+| Uma ação principal, com verbo: "Salvar cliente" | "OK", "Enviar", "Confirmar" |
+| Mostre: print, exemplo real, antes e depois | Parágrafo explicando |
+| Palavra do dia a dia | Sigla e termo técnico sem explicação |
+
+Depois de pronto, **corte**: se a pessoa entende sem aquilo, tire. O detalhe continua existindo, um clique ou uma seção depois. Só não corte aviso de risco, preço, prazo ou passo necessário.
+
+---
+
 ## 1. Antes de qualquer código: converse
 
 Nunca comece escrevendo código. Todo trabalho novo começa pela skill [`skills/triagem-de-projeto`](skills/triagem-de-projeto/SKILL.md), junto com a skill `brainstorming` do Superpowers.
@@ -76,27 +101,20 @@ Os padrões ficam em [`padroes/`](padroes). Primeiro defina o porte com [`porte-
 | [`bibliotecas.md`](padroes/bibliotecas.md) | ● | ● | ● | Sempre |
 | [`codigo-e-git.md`](padroes/codigo-e-git.md) | ● | ● | ● | Sempre |
 | [`qualidade-e-testes.md`](padroes/qualidade-e-testes.md) | ● | ● | ● | Sempre; no pequeno, só o mínimo do porte |
-| [`documentacao.md`](padroes/documentacao.md) | ○ | ● | ● | Outra pessoa vai usar ou manter |
-| [`dependencias.md`](padroes/dependencias.md) | ○ | ● | ● | Biblioteca fora do catálogo |
 | [`front-end.md`](padroes/front-end.md) | ● | ● | ● | Tem tela em HTML |
-| [`acessibilidade.md`](padroes/acessibilidade.md) | ○ | ● | ● | Tem tela que outras pessoas usam |
 | [`estilo-de-site.md`](padroes/estilo-de-site.md) | ● | ● | ● | É site |
-| [`seo.md`](padroes/seo.md) | ● | ● | ● | É site público |
-| [`performance.md`](padroes/performance.md) | ○ | ● | ● | É site público, ou há muito dado ou uso |
-| [`internacionalizacao.md`](padroes/internacionalizacao.md) | ○ | ○ | ● | Mostra data e valor, ou tem outro idioma |
+| [`acessibilidade.md`](padroes/acessibilidade.md) | ○ | ● | ● | Tem tela que outras pessoas usam |
 | [`arquitetura.md`](padroes/arquitetura.md) | — | ● | ● | Tem back-end |
-| [`system-design.md`](padroes/system-design.md) | — | ○ | ● | Várias peças ou integrações |
 | [`back-end.md`](padroes/back-end.md) | ○ | ● | ● | Tem API ou servidor |
-| [`api.md`](padroes/api.md) | ○ | ● | ● | Tem API |
-| [`dados-e-migracoes.md`](padroes/dados-e-migracoes.md) | ○ | ● | ● | Tem banco de dados |
-| [`erros-e-resiliencia.md`](padroes/erros-e-resiliencia.md) | ○ | ● | ● | Chama outro sistema ou recebe pagamento |
-| [`seguranca.md`](padroes/seguranca.md) | ○ | ● | ● | Fica na internet, tem login ou recebe arquivo |
+| [`dados.md`](padroes/dados.md) | ○ | ● | ● | Tem banco, ou guarda dado que não dá para refazer |
+| [`seguranca.md`](padroes/seguranca.md) | ○ | ● | ● | Fica na internet, tem login, senha ou chave, ou recebe arquivo |
+| [`erros-e-resiliencia.md`](padroes/erros-e-resiliencia.md) | ○ | ○ | ● | Chama outro sistema ou recebe pagamento |
 | [`privacidade-lgpd.md`](padroes/privacidade-lgpd.md) | ○ | ○ | ○ | Guarda dado de outras pessoas |
-| [`configuracao-e-segredos.md`](padroes/configuracao-e-segredos.md) | ○ | ● | ● | Usa senha ou chave |
-| [`backup-e-recuperacao.md`](padroes/backup-e-recuperacao.md) | ○ | ● | ● | Guarda dado que não dá para refazer |
-| [`observabilidade.md`](padroes/observabilidade.md) | — | ○ | ● | Roda em servidor e alguém depende dele |
-| [`ci-cd.md`](padroes/ci-cd.md) | — | ○ | ● | Tem publicação frequente ou mais de uma pessoa no código |
-| [`versionamento.md`](padroes/versionamento.md) | — | ○ | ● | Quem usa precisa saber a versão |
+| [`documentacao.md`](padroes/documentacao.md) | ○ | ○ | ● | Outra pessoa vai usar ou manter |
+| [`performance.md`](padroes/performance.md) | ○ | ○ | ● | É site público, ou há muito dado ou uso |
+| [`publicacao-e-monitoramento.md`](padroes/publicacao-e-monitoramento.md) | — | ○ | ● | Roda em servidor e alguém depende dele |
+| [`seo.md`](padroes/seo.md) | ○ | ○ | ○ | Site que precisa ser achado no Google |
+| [`idiomas.md`](padroes/idiomas.md) | ○ | ○ | ○ | Outro idioma está na spec |
 
 ● leia, se o projeto se encaixa em "Quando vale" · ○ não é comum nesse porte; leia só se "Quando vale" for claramente o caso · — dispense
 
@@ -133,7 +151,8 @@ Várias skills tratam do mesmo assunto. Quando discordarem:
 ## 6. Como escrever
 
 - **Na conversa:** curto e direto. A skill `caveman` pode ser usada aqui.
-- **Em spec, plano, README, commit e texto de interface:** completo e claro. **Nunca** use `caveman` nesses textos.
+- **Em spec, plano, README, commit e texto de interface:** direto e com frases completas. **Nunca** use `caveman` nesses textos.
+- Tudo passa pela "Regra número um: olhou, entendeu".
 - Idioma padrão: **português do Brasil**.
 
 ---
@@ -144,6 +163,7 @@ Não diga "pronto" sem:
 
 1. Rodar os testes e mostrar que passaram.
 2. Abrir a tela no navegador e olhar o print.
-3. Rodar o checklist do tipo de projeto, em [`checklists/`](checklists). No pequeno, só os itens que fazem sentido.
-4. Rodar a seção "Como conferir" de cada padrão listado no plano.
-5. Listar o que ficou de fora, se algo ficou.
+3. Fazer o teste dos 5 segundos em cada tela e documento novo e escrever as três respostas.
+4. Rodar o checklist do tipo de projeto, em [`checklists/`](checklists). No pequeno, só os itens que fazem sentido.
+5. Rodar a seção "Como conferir" de cada padrão listado no plano.
+6. Listar o que ficou de fora, se algo ficou.

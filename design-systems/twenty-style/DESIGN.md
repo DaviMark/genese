@@ -163,7 +163,7 @@ Em ferramenta local ou projeto pequeno, mantenha tabela, painel, tokens e botão
 
 ## Estados
 
-- **Vazio:** ícone, uma frase e o botão de criar o primeiro registro.
+- **Vazio:** ícone, uma frase que diz para que serve a tela e o botão de criar o primeiro registro.
 - **Carregando:** skeleton das linhas da tabela, nunca spinner na tela toda.
 - **Erro:** faixa discreta acima da tabela, com ação para tentar de novo.
 
