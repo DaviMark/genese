@@ -4,6 +4,18 @@ Tudo o que o Gênese usa, para que serve e como instalar. O script [`scripts/ins
 
 > Antes de instalar uma skill de terceiros, dê uma olhada no conteúdo dela. Uma skill são instruções que o agente vai seguir.
 
+### Já configurado neste repositório (Claude Code)
+
+Quem abre o Gênese no Claude Code e confia na pasta já recebe três itens:
+
+| Item | Onde está |
+|---|---|
+| Superpowers (inclui `brainstorming`) | Plugin declarado em `.claude/settings.json` |
+| caveman | Plugin declarado em `.claude/settings.json`; começa desligado por causa de `.caveman/config.json` |
+| graphify | Skill copiada em `.claude/skills/graphify` |
+
+As instruções abaixo valem para os outros agentes e para usar as skills em outros projetos.
+
 ---
 
 ## Metodologia
@@ -79,12 +91,16 @@ graphify install
 ```
 No Claude Code: `/graphify .` · No Codex: `$graphify .`
 
+Neste repositório, a skill já está em `.claude/skills/graphify` e instala o programa `graphifyy` no primeiro uso, se ele faltar. Para atualizar a cópia, rode `graphify install --project` em uma pasta temporária e copie só a pasta da skill: rodar aqui dentro altera o `CLAUDE.md` e cria hooks que falham para quem não tem o programa.
+
 ### caveman · opcional
 Faz o agente responder em frases curtas. **Só na conversa**, nunca em spec, plano, README, commit ou texto de interface.
 ```bash
 claude plugin marketplace add JuliusBrussee/caveman
 claude plugin install caveman@caveman
 ```
+
+Neste repositório, ele começa desligado. Ligue com `/caveman:caveman` e desligue com "stop caveman".
 
 ---
 
