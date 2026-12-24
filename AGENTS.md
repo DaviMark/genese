@@ -17,6 +17,12 @@ Na conversa, descubra:
 
 Só passe para o plano quando a pessoa confirmar o tipo. Só passe para o código quando ela aprovar o plano.
 
+### Projeto criado a partir do Gênese
+
+- **Confira o destino antes do primeiro commit:** rode `git remote -v`. Se o `origin` for `DaviMark/genese` e o trabalho for um projeto novo, pare e avise a pessoa. Código de projeto nunca vai para o repositório do Gênese.
+- **Depois do plano aprovado,** troque o `README.md` pelo do projeto, seguindo [`padroes/documentacao.md`](padroes/documentacao.md), e remova o `CONTRIBUTING.md`, que trata só do Gênese. Pergunte qual licença usar antes de mexer no `LICENSE`.
+- **Mantenha** `AGENTS.md`, os arquivos que apontam para ele, `skills/`, `padroes/`, `design-systems/` e `checklists/`.
+
 ---
 
 ## 2. O fluxo

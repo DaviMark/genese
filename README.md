@@ -4,7 +4,7 @@
 
 **Ponto de partida pra qualquer projeto feito com IA.**
 
-Clone o repositório, abra seu agente e ele já sabe como a gente trabalha:
+Crie um projeto a partir dele, abra seu agente e ele já sabe como a gente trabalha:
 como planejar, que visual seguir, que padrões de código usar e o que conferir antes de entregar.
 
 Funciona com **Claude Code · Codex · Gemini CLI · Antigravity · GitHub Copilot**
@@ -21,12 +21,20 @@ Todo projeto novo começava do mesmo jeito: colar princípios de design, regras 
 
 ## Como usar
 
-**1. Clone o Gênese como base do seu projeto**
+**1. Crie o repositório do seu projeto a partir do Gênese**
+
+[**Usar o Gênese como template →**](https://github.com/new?template_name=genese&template_owner=DaviMark)
+
+Ou, na página do repositório, clique em **Use this template** e depois em **Create a new repository**. Escolha o nome e se ele será público ou privado. O projeto nasce separado do Gênese, com todas as instruções dentro.
+
+Depois, abra o repositório novo no seu agente ou clone na sua máquina:
 
 ```bash
-git clone https://github.com/DaviMark/genese.git meu-projeto
+git clone https://github.com/SEU-USUARIO/meu-projeto.git
 cd meu-projeto
 ```
+
+> Não clone o Gênese direto para começar um projeto: o clone continua ligado a ele, e o código novo pode ser enviado para o repositório errado.
 
 **2. Instale as skills de terceiros** (só na primeira vez em cada máquina)
 
