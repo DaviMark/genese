@@ -43,11 +43,21 @@ Na conversa, descubra:
 
 Só passe para o plano quando a pessoa confirmar o tipo e o porte. Só passe para o código quando ela aprovar o plano.
 
-### Projeto criado a partir do Gênese
+### Se a pessoa mandou o link do Gênese para começar um projeto
 
-- **Confira o destino antes do primeiro commit:** rode `git remote -v`. Se o `origin` for `DaviMark/genese` e o trabalho for um projeto novo, pare e avise a pessoa. Código de projeto nunca vai para o repositório do Gênese.
-- **Depois do plano aprovado,** troque o `README.md` pelo do projeto, seguindo [`padroes/documentacao.md`](padroes/documentacao.md), e remova o `CONTRIBUTING.md`, que trata só do Gênese. Pergunte qual licença usar antes de mexer no `LICENSE`.
-- **Mantenha** `AGENTS.md`, os arquivos que apontam para ele, `skills/`, `padroes/`, `design-systems/` e `checklists/`.
+1. **Confira onde você está.** O destino é a pasta do projeto novo, nunca o repositório `DaviMark/genese`. Se `git remote -v` mostrar o Gênese, pare e avise.
+2. **Copie as regras** sem apagar nada que já exista. No Linux, dentro da pasta do projeto:
+
+```bash
+tmp=$(mktemp -d)
+git clone --depth 1 https://github.com/DaviMark/genese.git "$tmp/genese"
+rm -rf "$tmp/genese/.git" "$tmp/genese/README.md" "$tmp/genese/CONTRIBUTING.md" "$tmp/genese/LICENSE"
+(cd "$tmp/genese" && tar cf - .) | tar xf - --skip-old-files
+```
+
+   No Windows ou macOS sem essa opção do `tar`, copie do mesmo jeito: tudo menos esses quatro itens, sem sobrescrever.
+3. **Já existia um arquivo com o mesmo nome,** como `AGENTS.md` ou `CLAUDE.md`? Mantenha o do projeto, mostre a diferença e pergunte como juntar.
+4. **Comece a conversa** da seção 1. O `README.md` do projeto nasce depois do plano aprovado, seguindo [`padroes/documentacao.md`](padroes/documentacao.md).
 
 ---
 

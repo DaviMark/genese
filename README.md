@@ -7,7 +7,7 @@
 Um modelo de projeto com as regras prontas: conversa, visual, código e segurança.
 Você conta a ideia, e a IA pergunta, planeja, constrói e confere.
 
-[**Criar meu projeto →**](https://github.com/new?template_name=genese&template_owner=DaviMark)
+[**Como usar →**](#como-usar)
 
 <sub>Funciona com Claude Code · Codex · Gemini CLI · Antigravity · GitHub Copilot</sub>
 
@@ -28,15 +28,17 @@ Você conta a ideia, e a IA pergunta, planeja, constrói e confere.
 
 ## Como usar
 
-**1. Crie o projeto.** Clique em [**Criar meu projeto**](https://github.com/new?template_name=genese&template_owner=DaviMark), dê um nome e pronto: ele nasce separado, com todas as regras dentro.
+**1. Abra sua IA em uma pasta ou repositório novo.**
 
-**2. Abra o projeto novo na sua IA.** Na web, escolha o repositório que você acabou de criar. No computador, clone e abra a pasta dele.
+**2. Mande esta mensagem,** trocando a última linha pela sua ideia:
 
-**3. Conte o que você quer.**
+```
+Use https://github.com/DaviMark/genese como base deste projeto.
+Copie as regras para cá e siga o AGENTS.md.
+Quero controlar meus gastos, só no meu computador, com uns gráficos.
+```
 
-> Quero controlar meus gastos, só no meu computador, com uns gráficos.
-
-Ela responde com um resumo curto do que vai fazer. Você aprova, e só então começa.
+**3. Aprove o resumo.** Ela copia as regras, faz poucas perguntas e mostra o que vai fazer. Só começa depois do seu sim.
 
 <details>
 <summary><b>Primeira vez nesta máquina?</b> Instale as skills de apoio</summary>
@@ -50,8 +52,6 @@ Dentro da pasta do projeto:
 No Windows, use `.\scripts\instalar.ps1`. A lista completa está em [`docs/skills-e-mcps.md`](docs/skills-e-mcps.md).
 
 </details>
-
-> **Não clone o Gênese para começar um projeto.** O clone continua ligado a ele, e seu código pode ir para o lugar errado. Use o botão.
 
 ---
 
