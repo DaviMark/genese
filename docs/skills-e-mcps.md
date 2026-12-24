@@ -122,5 +122,6 @@ Neste repositório, ele começa desligado. Ligue com `/caveman:caveman` e deslig
 |---|---|
 | Claude Code | `CLAUDE.md` → `AGENTS.md` |
 | Codex | `AGENTS.md` |
+| Gemini CLI | `GEMINI.md` → `AGENTS.md` |
 | Antigravity | `.agent/rules/genese.md` → `AGENTS.md` |
 | GitHub Copilot | `.github/copilot-instructions.md` → `AGENTS.md` |

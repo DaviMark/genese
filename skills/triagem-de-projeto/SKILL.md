@@ -39,6 +39,8 @@ Se ficar entre dois tipos, explique a diferença em uma frase e pergunte qual a 
 | Desktop | `twenty-style` | `saas-pre-lancamento` (partes que se aplicam) | `owasp-security` |
 | Script | — | — | `padroes/back-end.md` |
 
+Os padrões de `padroes/` que valem para cada tipo estão na tabela da seção 4 do [`AGENTS.md`](../../AGENTS.md).
+
 ## Saída da triagem
 
 Feche com um resumo de no máximo seis linhas e peça confirmação:

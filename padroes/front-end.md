@@ -48,7 +48,7 @@ Todo valor visual vem de uma variável CSS em `tokens.css`. Nunca escreva cor ou
 ## Regras
 
 - **HTML semântico:** `<button>` para ação, `<a>` para navegação, `<label>` em todo campo.
-- **Acessibilidade:** contraste mínimo 4.5:1, foco visível, navegação completa pelo teclado.
+- **Acessibilidade:** contraste mínimo 4.5:1, foco visível, navegação completa pelo teclado. Ver [`acessibilidade.md`](acessibilidade.md).
 - **Responsivo:** mobile primeiro. Pontos de quebra em 640, 768, 1024 e 1280px.
 - **Imagens:** WebP, `loading="lazy"` fora da primeira dobra, `width` e `height` sempre definidos.
 - **Estados:** todo componente com dados tem os estados carregando, vazio, erro e sucesso.

@@ -74,3 +74,4 @@ cursor.execute(f"SELECT id, nome FROM clientes WHERE id = {cliente_id}")
 ## Logs
 
 - Registre o que aconteceu e quando, nunca senha, token ou dado pessoal.
+- Formato, níveis, métricas e alertas: ver [`observabilidade.md`](observabilidade.md).

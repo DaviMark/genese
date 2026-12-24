@@ -32,6 +32,14 @@ Peça ao agente: *"Audite o sistema contra `checklists/saas-pre-lancamento.md`, 
 - [ ] Todos os itens de [`padroes/seguranca.md`](../padroes/seguranca.md)
 - [ ] Revisão com a skill `owasp-security`
 
+## Qualidade e operação
+- [ ] Seção "Como conferir" de [`qualidade-e-testes.md`](../padroes/qualidade-e-testes.md)
+- [ ] Seção "Como conferir" de [`performance.md`](../padroes/performance.md)
+- [ ] Seção "Como conferir" de [`acessibilidade.md`](../padroes/acessibilidade.md)
+- [ ] Seção "Como conferir" de [`ci-cd.md`](../padroes/ci-cd.md)
+- [ ] Seção "Como conferir" de [`observabilidade.md`](../padroes/observabilidade.md)
+- [ ] Seção "Como conferir" de [`privacidade-lgpd.md`](../padroes/privacidade-lgpd.md)
+
 ## SEO e compartilhamento (páginas públicas)
 - [ ] Sitemap e `robots.txt`
 - [ ] Títulos únicos e meta descriptions

@@ -46,6 +46,8 @@ Base para todo projeto com login, dados pessoais ou dados da empresa. A skill `o
 
 ## Dados e privacidade
 
+Regras completas em [`privacidade-lgpd.md`](privacidade-lgpd.md).
+
 - [ ] Logs sem senha, token, CPF ou dados de cartão.
 - [ ] Dados pessoais com acesso restrito e registro de quem acessou.
 - [ ] Política de privacidade publicada (LGPD).

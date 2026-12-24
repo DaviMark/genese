@@ -7,7 +7,7 @@
 Clone o repositório, abra seu agente e ele já sabe como a gente trabalha:
 como planejar, que visual seguir, que padrões de código usar e o que conferir antes de entregar.
 
-Funciona com **Claude Code · Codex · Antigravity · GitHub Copilot**
+Funciona com **Claude Code · Codex · Gemini CLI · Antigravity · GitHub Copilot**
 
 </div>
 
@@ -103,7 +103,7 @@ O agente **não** sai escrevendo código. Primeiro ele conversa com você pra en
 |---|---|
 | [`AGENTS.md`](AGENTS.md) | **As instruções que o agente lê.** O coração do Gênese. |
 | [`skills/`](skills) | Skills próprias: triagem de projeto, leis de UX e tela de login |
-| [`padroes/`](padroes) | Como escrever front-end, back-end, arquitetura e segurança |
+| [`padroes/`](padroes) | O que usar, o que não usar e como conferir: código, testes, arquitetura, system design, segurança, LGPD, acessibilidade, performance, CI/CD, logs e documentação |
 | [`design-systems/`](design-systems) | Referências visuais, incluindo o estilo Twenty |
 | [`checklists/`](checklists) | O que conferir antes de lançar ou entregar |
 | [`docs/`](docs) | Lista completa de skills e MCPs, e como os agentes se encaixam |

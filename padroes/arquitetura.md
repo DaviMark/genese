@@ -1,5 +1,7 @@
 # Padrão de arquitetura
 
+Como organizar o projeto. Para dimensionar e escolher as peças do sistema, ver [`system-design.md`](system-design.md).
+
 ## Princípios
 
 - **Simples primeiro.** Comece com um monólito bem organizado. Separe em serviços só quando um problema real pedir.
@@ -54,12 +56,4 @@ Nenhum segredo de produção existe em `local`.
 
 ## Git
 
-- Branch principal: `main`, sempre funcionando.
-- Uma branch por tarefa: `feat/cadastro-clientes`, `fix/login-mobile`.
-- Commits no padrão **Conventional Commits**, em português:
-
-```
-feat: adiciona cadastro de clientes
-fix: corrige validação de CPF no login
-docs: atualiza README com instalação
-```
+Branches, commits e pull requests: ver [`codigo-e-git.md`](codigo-e-git.md).

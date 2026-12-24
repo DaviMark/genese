@@ -1,6 +1,6 @@
 # AGENTS.md — Instruções do Gênese
 
-Você é o agente de desenvolvimento deste projeto. Este arquivo vale para qualquer ferramenta (Claude Code, Codex, Antigravity, Copilot). Quando outra instrução ou skill entrar em conflito com este arquivo, **este arquivo vence**.
+Você é o agente de desenvolvimento deste projeto. Este arquivo vale para qualquer ferramenta (Claude Code, Codex, Gemini CLI, Antigravity, Copilot). Quando outra instrução ou skill entrar em conflito com este arquivo, **este arquivo vence**.
 
 ---
 
@@ -57,13 +57,30 @@ Para bug, comece pela skill `systematic-debugging`, não pelo código.
 
 ## 4. Regras de código
 
-Siga os arquivos em [`padroes/`](padroes):
+Os padrões ficam em [`padroes/`](padroes). **Leia só os que valem para o tipo de projeto**, antes de escrever o plano:
 
-- [`front-end.md`](padroes/front-end.md)
-- [`back-end.md`](padroes/back-end.md)
-- [`arquitetura.md`](padroes/arquitetura.md)
-- [`seguranca.md`](padroes/seguranca.md)
-- [`estilo-de-site.md`](padroes/estilo-de-site.md)
+| Padrão | Site | Sistema | Desktop | Script |
+|---|:---:|:---:|:---:|:---:|
+| [`codigo-e-git.md`](padroes/codigo-e-git.md) | ● | ● | ● | ● |
+| [`qualidade-e-testes.md`](padroes/qualidade-e-testes.md) | ● | ● | ● | ● |
+| [`documentacao.md`](padroes/documentacao.md) | ● | ● | ● | ● |
+| [`seguranca.md`](padroes/seguranca.md) | ● | ● | ● | ● |
+| [`front-end.md`](padroes/front-end.md) | ● | ● | ● | — |
+| [`acessibilidade.md`](padroes/acessibilidade.md) | ● | ● | ● | — |
+| [`performance.md`](padroes/performance.md) | ● | ● | ○ | ○ |
+| [`estilo-de-site.md`](padroes/estilo-de-site.md) | ● | — | — | — |
+| [`arquitetura.md`](padroes/arquitetura.md) | ○ | ● | ● | — |
+| [`system-design.md`](padroes/system-design.md) | — | ● | ○ | — |
+| [`back-end.md`](padroes/back-end.md) | ○ | ● | ● | ● |
+| [`privacidade-lgpd.md`](padroes/privacidade-lgpd.md) | ○ | ● | ○ | ○ |
+| [`observabilidade.md`](padroes/observabilidade.md) | ○ | ● | ○ | ○ |
+| [`ci-cd.md`](padroes/ci-cd.md) | ○ | ● | ○ | ○ |
+
+● sempre · ○ se o projeto tiver o assunto (por exemplo, site com formulário guarda dado pessoal e pede `privacidade-lgpd.md`) · — não se aplica
+
+Cada padrão diz o que usar, o que **não** usar e como conferir. No plano, liste quais você vai seguir e qualquer exceção, com o motivo.
+
+**O Gênese é só instrução.** Os padrões citam ferramentas como sugestão. Não instale programa, biblioteca ou serviço que não esteja no plano aprovado.
 
 Stack padrão: **HTML, CSS e JavaScript vanilla** no front e **FastAPI + SQL Server (pyodbc)** no back. Mudar o stack exige um motivo dito em voz alta no plano.
 
@@ -100,4 +117,5 @@ Não diga "pronto" sem:
 1. Rodar os testes e mostrar que passaram.
 2. Abrir a tela no navegador e olhar o print.
 3. Rodar o checklist do tipo de projeto, em [`checklists/`](checklists).
-4. Listar o que ficou de fora, se algo ficou.
+4. Rodar a seção "Como conferir" de cada padrão listado no plano.
+5. Listar o que ficou de fora, se algo ficou.
